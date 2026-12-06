@@ -45,7 +45,7 @@ perl -pi -e 's%\r\n$%\n%' $(find . -name '*.py')
 perl -pi -e 's%\r\n$%\n%' $(find . -name '*.cfg')
 perl -pi -e 's%\r\n$%\n%' $(find . -name '*.txt')
 
-%patch -p0
+%patch 0 -p0
 
 cat << EOF > README.Mandriva
 This RPM incorporate a patch made by Cedric Delfosse, of Debian, to use the
